@@ -21,6 +21,7 @@ A developer exploring **AI agents**, **developer tools**, and **cloud infrastruc
 #### Recent Activity (Last 2 Months)
 
 <!-- ACTIVITY_START -->
+- [qiniu/api-specs](https://github.com/qiniu/api-specs) (2 merged PRs)
 - [Isodo](https://github.com/DROWNING2003/Isodo) (100+ commits)
 - [qiniu/python-sdk](https://github.com/qiniu/python-sdk) (2 merged PRs)
 - [qiniu/nodejs-sdk](https://github.com/qiniu/nodejs-sdk) (3 merged PRs)
@@ -28,12 +29,11 @@ A developer exploring **AI agents**, **developer tools**, and **cloud infrastruc
 - [qiniu/go-sdk](https://github.com/qiniu/go-sdk) (2 merged PRs)
 - [qiniu/qshell](https://github.com/qiniu/qshell) (3 merged PRs)
 - [ankerctl](https://github.com/DROWNING2003/ankerctl) (10 commits, [v0.6.0](https://github.com/DROWNING2003/ankerctl/releases/tag/v0.6.0))
-- [qiniu/api-specs](https://github.com/qiniu/api-specs) (1 merged PR)
 - [qiniu/deployment](https://github.com/qiniu/deployment) (1 merged PR)
 <!-- ACTIVITY_END -->
 
 ---
 
 <sub><!-- UPDATED_START -->
-_Last updated: 2026-12-02 21:36 UTC_
+_Last updated: 2026-12-04 01:07 UTC_
 <!-- UPDATED_END --></sub>
