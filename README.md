@@ -29,11 +29,10 @@ A developer exploring **AI agents**, **developer tools**, and **cloud infrastruc
 - [qiniu/skills](https://github.com/qiniu/skills) (1 merged PR)
 - [qiniu/qshell](https://github.com/qiniu/qshell) (3 merged PRs)
 - [ankerctl](https://github.com/DROWNING2003/ankerctl) (10 commits, [v0.6.0](https://github.com/DROWNING2003/ankerctl/releases/tag/v0.6.0))
-- [qiniu/deployment](https://github.com/qiniu/deployment) (1 merged PR)
 <!-- ACTIVITY_END -->
 
 ---
 
 <sub><!-- UPDATED_START -->
-_Last updated: 2026-12-20 05:05 UTC_
+_Last updated: 2026-12-21 05:43 UTC_
 <!-- UPDATED_END --></sub>
