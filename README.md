@@ -21,7 +21,8 @@ A developer exploring **AI agents**, **developer tools**, and **cloud infrastruc
 #### Recent Activity (Last 2 Months)
 
 <!-- ACTIVITY_START -->
-- [dive-ui](https://github.com/DROWNING2003/dive-ui) (50 commits)
+- [dive-ui](https://github.com/DROWNING2003/dive-ui) (52 commits)
+- [dcron](https://github.com/DROWNING2003/dcron) (3 commits, [v0.3.1](https://github.com/DROWNING2003/dcron/releases/tag/v0.3.1))
 - [qiniu/go-sdk](https://github.com/qiniu/go-sdk) (4 merged PRs)
 - [qiniu/api-specs](https://github.com/qiniu/api-specs) (2 merged PRs)
 - [Isodo](https://github.com/DROWNING2003/Isodo) (82 commits)
@@ -35,5 +36,5 @@ A developer exploring **AI agents**, **developer tools**, and **cloud infrastruc
 ---
 
 <sub><!-- UPDATED_START -->
-_Last updated: 2026-12-25 06:04 UTC_
+_Last updated: 2026-12-26 05:56 UTC_
 <!-- UPDATED_END --></sub>
