@@ -2,6 +2,8 @@
 
 有限的生命，探索无限的可能。
 
+Blog: [drowning.top](https://drowning.top)
+
 A developer exploring **AI agents**, **developer tools**, and **cloud infrastructure**. I enjoy building with Go and TypeScript, understanding systems from the inside out, and turning experiments into useful software.
 
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
